@@ -9,5 +9,5 @@ SPRINTS:
 - [Sprint 04]()
 - [DOCUMENTAÇÃO DO PROJETO]()
 
-Foi um prazer poder compartilhar a idéia e os estudos!
-<br>Manolitos agradece sua participação e interesse!
+Foi um prazer poder compartilhar as idéias e os estudos!
+<br>Manolito agradece sua participação e interesse!
