@@ -30,5 +30,5 @@ Nesta sprint, conseguimos implementar com sucesso o Controle de Reprodução de 
 
 <h2>📉 Gráfico de Burndown:</h2>
 
-![BurndownS1](https://github.com/manolito-fatec/docs/blob/main/assets/BurndownS1.png)
+![BurndownS1](https://github.com/manolito-fatec/docs/blob/main/assets/BurndownS2.png)
 
