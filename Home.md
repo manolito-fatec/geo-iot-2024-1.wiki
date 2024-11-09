@@ -5,7 +5,7 @@ Com base nos estudos apresentados na FATEC - Professor Jassen Vidal, de São Jos
 SPRINTS:
 - [Sprint 01](https://github.com/manolito-fatec/geo-iot-2024-1/wiki/Sprint-01)
 - [Sprint 02](https://github.com/manolito-fatec/geo-iot-2024-1/wiki/Sprint-02)
-- [Sprint 03]()
+- [Sprint 03](https://github.com/manolito-fatec/geo-iot-2024-1/wiki/Sprint-03)
 - [Sprint 04]()
 - [DOCUMENTAÇÃO DO PROJETO]()
 
