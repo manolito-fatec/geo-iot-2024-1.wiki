@@ -19,5 +19,5 @@ Nesta sprint tivemos como objetivo principal desenvolver as funcionalidades para
 
 <h2>📉 Gráfico de Burndown:</h2>
 
-![BurndownS1](https://github.com/manolito-fatec/docs/blob/main/assets/BurndownS2.png)
+![BurndownS1](https://github.com/manolito-fatec/docs/blob/main/assets/.png)
 
