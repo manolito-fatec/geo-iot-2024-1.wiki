@@ -18,5 +18,3 @@ Nessa sprint, focaremos na implementação de uma funcionalidade de pesquisa que
 | Valor para o negócio | A implementação de funcionalidades de filtro e pesquisa permitirá ao administrador localizar informações específicas com rapidez e precisão, resultando em economia de tempo e aumento da eficiência operacional. Essa funcionalidade pode reduzir o tempo de busca por dados críticos, permitindo que decisões sejam tomadas de maneira mais ágil, como alocação de recursos( se aquele usuário necessita de alguma funcionalidade a mais, como verificar nível da bateria do IoT ), identificação de anomalias ( se está parado por muito tempo ou parou derrepentemente ) , otimização de rotas, respostas a incidentes, análise de desempenho e planejamento estratégico. Além disso, a interface responsiva e a integração com o mapa interativo melhoram a experiência do usuário, facilitando o gerenciamento de múltiplas fontes de dados e aumentando a produtividade da equipe. |
 
 <h2>📉 Gráfico de Burndown:</h2>
-
-![BurndownS4](https://github.com/manolito-fatec/docs/blob/main/assets/.png)
