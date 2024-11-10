@@ -19,4 +19,4 @@ Nessa sprint, focaremos na implementação de uma funcionalidade de pesquisa que
 
 <h2>📉 Gráfico de Burndown:</h2>
 
-![BurndownS1](https://github.com/manolito-fatec/docs/blob/main/assets/.png)
+![BurndownS4](https://github.com/manolito-fatec/docs/blob/main/assets/.png)
