@@ -19,5 +19,5 @@ Nesta sprint, o objetivo principal foi a implementação do geofencing, onde ár
 
 <h2>📉 Gráfico de Burndown:</h2>
 
-![BurndownS1](https://github.com/manolito-fatec/docs/blob/main/assets/BurndownS3.png)
+![BurndownS3](https://github.com/manolito-fatec/docs/blob/main/assets/BurndownS3.png)
 
