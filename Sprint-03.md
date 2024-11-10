@@ -5,7 +5,7 @@
 
 <h2>🎯Objetivos da Sprint 03:</h2>
 
-Nesta sprint tivemos como objetivo principal desenvolver as funcionalidades para plotagem da rota e histórico de paradas. Dessa forma conseguimos atender as expectativas do cliente para que conseguisse visualizar as rotas e fluxo no mapa. Pensando na experiência do usuário e em uma melhor organização das informações dispostas.
+Nesta sprint, o objetivo principal foi a implementação do geofencing, onde áreas de interesse específicas são configuradas para que usuários presentes nessas áreas apareçam no sistema, melhorando a experiência e a organização das informações visuais.
 
 <h2>📈Product Backlog Sprint 03</h2>
 
@@ -19,5 +19,5 @@ Nesta sprint tivemos como objetivo principal desenvolver as funcionalidades para
 
 <h2>📉 Gráfico de Burndown:</h2>
 
-![BurndownS1](https://github.com/manolito-fatec/docs/blob/main/assets/.png)
+![BurndownS1](https://github.com/manolito-fatec/docs/blob/main/assets/BurndownS3.png)
 
